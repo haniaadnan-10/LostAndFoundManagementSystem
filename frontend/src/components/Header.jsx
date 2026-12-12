@@ -1,22 +1,65 @@
-import React from 'react';
+import React, {useState} from 'react';
+import { User, Menu, X } from "lucide-react";
 
 const Header = () => {
+
+    const [isOpen, setIsOpen] = useState(false);
+
     return (
-        <div>
-            <header>
-                <div>
-                    logo
+            <header className='w-full px-6 md:px-10 py-5 md:py-7 bg-paper font-sans text-sm font-semibold text-ink'>
+
+                {/* top navbar  */}
+                <div className='flex justify-between items-center'>
+                  <div className='font-display text-[29px] font-extrabold'>
+                    FindIt
+                    <span className='text-tag'>.</span>
                 </div>
-                <div>
-                    <ul>
-                        <li><a href="#">Browse Items</a></li>
-                        <li><a href="#">How It Works</a></li>
-                        <li><a href="#">Report Lost</a></li>
-                        <li><a href="#">Report Found</a></li>
+
+                {/* desktop nav  */}
+                <nav className='hidden md:block'>
+                    <ul className='flex flex-row gap-5 '>
+                        <li className='hover:underline'><a href="#">Browse Items</a></li>
+                        <li className='hover:underline'><a href="#">How It Works</a></li>
+                        <li className='hover:underline'><a href="#">Report Lost</a></li>
+                        <li className='hover:underline'><a href="#">Report Found</a></li>
                     </ul>
-                </div>
-            </header>
+                </nav>
+                
+                {/* right side button  */}
+                <div className="flex items-center gap-2">
+                    {/*login button  */}
+                    <button className='flex item-center gap-1 h px-2 md:px-4 py-2 justify-center items-center  border-2 border-ink bg-white text-ink font-sans hover:cursor-pointer hover:translate-y-0.5 hover:shadow-tag transition-all duration-200'>
+                    <span><User size={18} className="text-ink" /></span>
+                    Login
+                </button>
+
+                {/* mobile only */}
+                <button className='md:hidden p-2 flex justify-center border-2 border-ink cursor-pointer bg-white'>
+                    {/* onClick = {() => setIsOpen(!isOpen)}
+                    aria-label = {isOpen ? "Close menu" : "Open menu"}
+                    aria-expanded = {isOpen}
+                    aria-controls = "mobile-menu"
+                    {isOpen ? <X size={18} /> :  */}
+                    <Menu size={18} className='text-ink'/>
+                </button>
+            </div>  
+
+            {/* Mobile Dropdown
+            {isOpen && (
+                <nav id="mobile-menu" className="md:hidden mt-4 border-t border-ink/30 pt-4">
+                    <ul className="flex flex-col gap-4">
+                        <li><a href="#browse" onClick={() => setIsOpen(false)}>Browse Items</a></li>
+                        <li><a href="#how-it-works" onClick={() => setIsOpen(false)}>How It Works</a></li>
+                        <li><a href="#report-lost" onClick={() => setIsOpen(false)}>Report Lost</a></li>
+                        <li><a href="#report-found" onClick={() => setIsOpen(false)}>Report Found</a></li>
+                    </ul>
+                </nav>
+            )} */}
         </div>
+
+                
+                
+        </header>
     )
 }
 

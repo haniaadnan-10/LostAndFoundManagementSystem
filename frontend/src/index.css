@@ -1,1 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap");
+
 @import "tailwindcss";
+
+@theme {
+/* Colors */
+  --color-paper: #FAF6EE;
+  --color-ink: #1B1B1F;
+  --color-tag: #E4572E;
+  --color-forest: #1F4D3A;
+  --color-highlight: #F2C94C;
+  --color-muted: #6B675F;
+  --color-danger: #B3261E;
+
+  /* Fonts */
+  --font-display: "Bricolage Grotesque", sans-serif;
+  --font-sans: "DM Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  /* Border radius */
+  --radius-card: 12px;
+}
+
+/* Custom shadow */
+@utility shadow-tag {
+  box-shadow: 4px 4px 0 #1B1B1F;
+}
