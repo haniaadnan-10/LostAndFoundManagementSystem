@@ -34,28 +34,31 @@ const Header = () => {
                 </button>
 
                 {/* mobile only */}
-                <button className='md:hidden p-2 flex justify-center border-2 border-ink cursor-pointer bg-white'>
-                    {/* onClick = {() => setIsOpen(!isOpen)}
+                <button className='md:hidden p-2 flex justify-center border-2 border-ink cursor-pointer bg-white'
+                onClick = {() => setIsOpen(!isOpen)}
                     aria-label = {isOpen ? "Close menu" : "Open menu"}
                     aria-expanded = {isOpen}
                     aria-controls = "mobile-menu"
-                    {isOpen ? <X size={18} /> :  */}
-                    <Menu size={18} className='text-ink'/>
+                    
+                >
+                    {isOpen ? <X size={18} /> : 
+                    <Menu size={18} className='text-ink'/>}
                 </button>
             </div>  
-
-            {/* Mobile Dropdown
+        </div>
+        
+            {/* Mobile Dropdown */}
             {isOpen && (
-                <nav id="mobile-menu" className="md:hidden mt-4 border-t border-ink/30 pt-4">
-                    <ul className="flex flex-col gap-4">
-                        <li><a href="#browse" onClick={() => setIsOpen(false)}>Browse Items</a></li>
-                        <li><a href="#how-it-works" onClick={() => setIsOpen(false)}>How It Works</a></li>
-                        <li><a href="#report-lost" onClick={() => setIsOpen(false)}>Report Lost</a></li>
-                        <li><a href="#report-found" onClick={() => setIsOpen(false)}>Report Found</a></li>
+                <nav id="mobile-menu" className="md:hidden mt-4 border-t border-ink/30 pt-4 ">
+                    <ul className="grid grid-cols-2 gap-y-4 gap-x-6 text-center">
+                        <li ><a href="#" onClick={() => setIsOpen(false)}>Browse Items</a></li>
+                        <li><a href="#" onClick={() => setIsOpen(false)}>How It Works</a></li>
+                        <li><a href="#" onClick={() => setIsOpen(false)}>Report Lost</a></li>
+                        <li><a href="#" onClick={() => setIsOpen(false)}>Report Found</a></li>
                     </ul>
                 </nav>
-            )} */}
-        </div>
+            )}
+        
 
                 
                 
