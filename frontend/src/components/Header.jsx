@@ -6,7 +6,7 @@ const Header = () => {
     const [isOpen, setIsOpen] = useState(false);
 
     return (
-            <header className='w-full px-6 md:px-10 py-5 md:py-7 bg-paper font-sans text-sm font-semibold text-ink'>
+            <header className='w-full px-6 md:px-10 py-5 md:py-7 bg-paper font-sans text-sm font-semibold text-ink border-b-[1.5px] border-ink'>
 
                 {/* top navbar  */}
                 <div className='flex justify-between items-center'>
@@ -46,7 +46,7 @@ const Header = () => {
                 </button>
             </div>  
         </div>
-        
+
             {/* Mobile Dropdown */}
             {isOpen && (
                 <nav id="mobile-menu" className="md:hidden mt-4 border-t border-ink/30 pt-4 ">
