@@ -1,6 +1,6 @@
 import React from "react";
 import {Plus, Tag, Search} from "lucide-react"
-import findit_hero from "../assets/findit_hero.svg";
+import findit_hero from "../../assets/findit_hero.svg";
 
 const HeroSection = () => {
     return (

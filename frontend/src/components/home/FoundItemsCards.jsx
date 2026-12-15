@@ -1,6 +1,6 @@
 import React from "react";
 import {Check, MapPin, ArrowRight } from "lucide-react"
-import headphones from "../assets/headphones.webp";
+import headphones from "../../assets/headphones.webp";
 
 
 const FoundItemsCards = () => {
