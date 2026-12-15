@@ -7,14 +7,17 @@ import Footer from "../components/Footer";
 
 const Home = () => {
     return (
-        <div>
+        <>
             <Header />
             <HeroSection />
             <FoundItemsCards />
             <HowItWorks />
             <CampusAtAGlance />
             <Footer />
-        </div>
+        </>
+        
+            
+        
     )
 }
 
