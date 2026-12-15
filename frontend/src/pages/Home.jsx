@@ -1,5 +1,6 @@
 import Header from "../components/Header";
 import HeroSection from "../components/HeroSection";
+import FoundItemsCards from "../components/FoundItemsCards";
 import Footer from "../components/Footer";
 import {StickyNote, Search, ShieldCheck, MapPin, Clock5} from "lucide-react"
 
@@ -8,6 +9,7 @@ const Home = () => {
         <div>
             <Header />
             <HeroSection />
+            <FoundItemsCards />
             {/* thats how it works  */}
                 <section className="border-b-[1.5px] border-ink bg-[#F1EADC]">
                     <div className="mx-auto max-w-[1440px] px-6 md:px-8 py-10 md:py-12">
