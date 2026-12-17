@@ -1,4 +1,5 @@
 import React from 'react';
+import {Link} from "react-router-dom"
 
 const Footer = () => {
     return (
@@ -20,10 +21,10 @@ const Footer = () => {
                 
 
                 <nav className='flex items-center'>
-                    <ul className='flex flex-wrap gap-x-6 gap-y-3 text-[12px]'>
+                    <ul className='flex flex-wrap gap-x-6 gap-y-3 text-[16px]'>
                         <li className='hover:underline'><a href="#">Browse Items</a></li>
                         <li className='hover:underline'><a href="#">How It Works</a></li>
-                        <li className='hover:underline'><a href="#">Student Dashboard</a></li>
+                        <li className='hover:underline'><Link to="/student">Student Dashboard</Link></li>
                         <li className='hover:underline'><a href="#">Staff Desk</a></li>
                     </ul>
                 </nav>
