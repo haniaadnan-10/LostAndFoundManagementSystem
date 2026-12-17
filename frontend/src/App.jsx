@@ -1,17 +1,16 @@
 import React from "react";
-import {BrowserRouter, Routes, Route } from "react-router-dom"
-import Home from "./pages/Home"
+import Home from "./pages/Home";
 import Browse from "./pages/Browse";
+import ReportLost from "./pages/ReportLost";
+import LoginForm from "./components/forms/LoginForm";
 
 const App = () => {
   return (
     <>
-      <BrowserRouter>
-        <Routes>
-          <Route path="/" element={<Home />}/>
-          <Route path="/browse" element={<Browse />} />
-        </Routes>
-      </BrowserRouter>
+      {/* <Home /> */}
+      {/* <Browse /> */}
+      {/* <ReportLost /> */}
+      <LoginForm />
     </>
   );
 };
