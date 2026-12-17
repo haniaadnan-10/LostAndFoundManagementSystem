@@ -20,7 +20,7 @@ const Footer = () => {
                 </div>
                 
 
-                <nav className='flex items-center'>
+                <nav className='mt-5 flex items-center'>
                     <ul className='flex flex-wrap gap-x-6 gap-y-3 text-[16px]'>
                         <li className='hover:underline'><a href="#">Browse Items</a></li>
                         <li className='hover:underline'><a href="#">How It Works</a></li>

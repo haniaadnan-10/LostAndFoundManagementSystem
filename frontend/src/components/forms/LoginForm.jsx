@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { useNavigate, Link } from "react-router-dom";
+import { useNavigate, useLocation, Link } from "react-router-dom";
 
 import Header from "../Header";
 import Footer from "../Footer";
@@ -8,6 +8,7 @@ import Footer from "../Footer";
 const LoginForm = () => {
 
   const navigate = useNavigate();
+  const location = useLocation();
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -17,15 +18,18 @@ const LoginForm = () => {
     e.preventDefault();
 
     if (email === "" || password === "") {
-      setMessage("Please fill all fields");
+        setMessage("Please fill all fields");
     }
     else if (!email.endsWith("@university.edu")) {
-      setMessage("Please enter a valid university email");
+        setMessage("Please enter a valid university email");
     }
     else {
-      setMessage("Login successful!");
-      setEmail("");
-      setPassword("");
+        // Temporary login state for frontend testing
+        sessionStorage.setItem("isLoggedIn", "true");
+
+        const destination = location.state?.from?.pathname || "/";
+
+        navigate(destination, { replace: true });
     }
   };
 
@@ -87,6 +91,7 @@ const LoginForm = () => {
               <button
                 type="submit"
                 className="mb-2 w-full inline-flex justify-center items-center border-[1.5px] border-ink bg-forest px-4 py-2.5 font-bold text-sm font-sans cursor-pointer text-white transition-all hover:-translate-y-0.5 hover:shadow-tag"
+                
               >
                 Login
               </button>

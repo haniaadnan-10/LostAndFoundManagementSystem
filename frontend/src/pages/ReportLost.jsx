@@ -11,7 +11,7 @@ const ReportLost = () => {
         <>
             <Header />
 
-            <main className="flex min-h-screen flex-col bg-paper border-b-[1.5px] border-ink">
+            <main className="flex flex-col bg-paper border-b-[1.5px] border-ink">
                 <section className="mx-auto w-full max-w-[1440px] px-6 md:px-8 py-10 md:py-12">
                     <div>
                         <p className="mb-3 text-sm text-forest uppercase tracking-[4px] font-bold font-mono">

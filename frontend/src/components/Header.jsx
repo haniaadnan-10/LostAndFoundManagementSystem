@@ -2,6 +2,7 @@ import React, {useState} from 'react';
 import {Link} from "react-router-dom";
 import { User, Menu, X } from "lucide-react";
 
+
 const Header = () => {
 
     const [isOpen, setIsOpen] = useState(false);
@@ -22,8 +23,8 @@ const Header = () => {
                         <li className='hover:underline'><Link to="/">Home</Link></li>
                         <li className='hover:underline'><Link to="/browse">Browse Items</Link></li>
                         <li className='hover:underline'><a href="#">How It Works</a></li>
-                        <li className='hover:underline'><Link to="/report-lost">Report Lost</Link></li>
-                        <li className='hover:underline'><a href="#">Report Found</a></li>
+                        <li className='hover:underline'><Link to="/sign-in-required/lost">Report Lost</Link></li>
+                        <li className='hover:underline'><Link to="/sign-in-required/found">Report Found</Link></li>
                     </ul>
                 </nav>
                 
@@ -55,8 +56,8 @@ const Header = () => {
                     <ul className="grid grid-cols-2 gap-y-4 gap-x-6 text-center">
                         <li ><a href="#" onClick={() => setIsOpen(false)}>Browse Items</a></li>
                         <li><a href="#" onClick={() => setIsOpen(false)}>How It Works</a></li>
-                        <li><a href="#" onClick={() => setIsOpen(false)}>Report Lost</a></li>
-                        <li><a href="#" onClick={() => setIsOpen(false)}>Report Found</a></li>
+                        <li><Link to="/sign-in-required/lost" onClick={closeMenu}>Report Lost</Link></li>
+                        <li><Link to="/sign-in-required/found" onClick={closeMenu}>Report Found</Link></li>
                     </ul>
                 </nav>
             )}
