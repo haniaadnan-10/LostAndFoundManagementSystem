@@ -14,10 +14,7 @@ const Home = () => {
             <HowItWorks />
             <CampusAtAGlance />
             <Footer />
-        </>
-        
-            
-        
+        </> 
     )
 }
 

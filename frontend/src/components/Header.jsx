@@ -1,4 +1,5 @@
 import React, {useState} from 'react';
+import {Link} from "react-router-dom";
 import { User, Menu, X } from "lucide-react";
 
 const Header = () => {
@@ -18,7 +19,8 @@ const Header = () => {
                 {/* desktop nav  */}
                 <nav className='hidden md:block'>
                     <ul className='flex flex-row gap-5 '>
-                        <li className='hover:underline'><a href="#">Browse Items</a></li>
+                        <li className='hover:underline'><Link to="/">Home</Link></li>
+                        <li className='hover:underline'><Link to="/browse">Browse Items</Link></li>
                         <li className='hover:underline'><a href="#">How It Works</a></li>
                         <li className='hover:underline'><a href="#">Report Lost</a></li>
                         <li className='hover:underline'><a href="#">Report Found</a></li>

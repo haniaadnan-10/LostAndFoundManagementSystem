@@ -15,7 +15,7 @@ const Browse = () => {
 
                 <div className="">
                     <p className="mb-3 font-mono text-forest text-sm font-semibold uppercase">The campus noticeboard</p>
-                    <h1 className=" font-sans text-4xl font-bold ">Lost something? Start here.</h1>
+                    <h1 className=" font-sans text-5xl font-bold leading-[.98] tracking-[-.055em]">Lost something? Start here.</h1>
                     <p className="mt-3 max-w-2xl font-sans text-base text-muted ">Search campus listings, or filter by the details you remember.</p>
                 </div>
 
@@ -35,7 +35,7 @@ const Browse = () => {
                 </div>
 
                 {/* buttons  */}
-                <div className="mt-5 flex gap-4">
+                <div className="mt-5 mb-5 flex gap-4">
                     <button className="px-4 py-2.5 inline-flex justify-center items-center min-h-11 border-[1.5px] border-ink bg-white font-sans text-sm font-bold cursor-pointer hover:bg-forest hover:text-white hover:shadow-tag transition-all hover:translate-y-0.5"
                     // aria-pressed={activeFilter === "All items"}
                     // onClick={() => setActiveFilter("All items")}
@@ -52,9 +52,62 @@ const Browse = () => {
                     <button className="px-4 py-2.5 inline-flex justify-center items-center min-h-11 border-[1.5px] border-ink bg-white font-sans text-sm font-bold cursor-pointer hover:bg-forest hover:text-white hover:shadow-tag transition-all hover:translate-y-0.5">
                         Found</button>
                 </div>
+
+                {/* filters  */}
+                <div className="mb-5 grid gap-3 sm:grid-cols-3"> 
+                    <label htmlFor=""
+                    className="grid gap-1.5 text-sm font-bold"
+                    >
+                        Categories
+                        <select name="" id="" className="border-[1.5px] border-ink bg-white min-h-12 px-3 py-2 text-base placeholder:text-muted">
+                            <option value="">All Categories</option>
+                            <option value="">Electronics</option>
+                            <option value="">Sample 2</option>
+                            <option value="">Sample 3</option>
+                            <option value="">Sample 4</option>
+                            <option value="">Sample 5</option>
+                            <option value="">Sample 6</option>
+                            <option value="">Sample 7</option>
+                        </select>
+                    </label>
+
+                    <label htmlFor=""
+                    className="grid gap-1.5 text-sm font-bold"
+                    >
+                        Location
+                        <select name="" id="" className="border-[1.5px] border-ink bg-white min-h-12 px-3 py-2 text-base placeholder:text-muted">
+                            <option value="">All Locations</option>
+                            <option value="">Electronics</option>
+                            <option value="">Sample 2</option>
+                            <option value="">Sample 3</option>
+                            <option value="">Sample 4</option>
+                            <option value="">Sample 5</option>
+                            <option value="">Sample 6</option>
+                            <option value="">Sample 7</option>
+                        </select>
+                    </label>
+
+                    <label htmlFor=""
+                    className="grid gap-1.5 text-sm font-bold"
+                    >
+                        Date
+                        <select name="" id="" className="border-[1.5px] border-ink bg-white min-h-12 px-3 py-2 text-base placeholder:text-muted">
+                            <option value="">Any Date</option>
+                            <option value="">Past 7 days</option>
+                            <option value="">Past 30 days</option>
+                            
+                        </select>
+                    </label>
+                    
+                </div>
+
+                <div className="mb-5 flex justify-between items-center">
+                    <p className="font-mono text-xs"> 5 listings</p>
+                    <button className="font-sans font-bold  text-sm bg-white px-3 py-2 border-[1.5px] border-ink cursor-pointer hover:shadow-tag transition-all translate-y-0.5">Clear filters</button>
+                </div>
             </section>
           </main>
-          {/* <Footer /> */}
+          <Footer />
         </>
     )
 }

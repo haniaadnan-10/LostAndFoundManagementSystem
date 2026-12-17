@@ -1,12 +1,17 @@
 import React from "react";
+import {BrowserRouter, Routes, Route } from "react-router-dom"
 import Home from "./pages/Home"
 import Browse from "./pages/Browse";
 
 const App = () => {
   return (
     <>
-      {/* <Home /> */}
-      <Browse />
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<Home />}/>
+          <Route path="/browse" element={<Browse />} />
+        </Routes>
+      </BrowserRouter>
     </>
   );
 };
