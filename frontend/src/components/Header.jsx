@@ -22,7 +22,7 @@ const Header = () => {
                         <li className='hover:underline'><Link to="/">Home</Link></li>
                         <li className='hover:underline'><Link to="/browse">Browse Items</Link></li>
                         <li className='hover:underline'><a href="#">How It Works</a></li>
-                        <li className='hover:underline'><a href="#">Report Lost</a></li>
+                        <li className='hover:underline'><Link to="/report-lost">Report Lost</Link></li>
                         <li className='hover:underline'><a href="#">Report Found</a></li>
                     </ul>
                 </nav>
