@@ -1,6 +1,5 @@
 import React from "react";
-import {BrowserRouter, Routes, Route } from "react-router-dom"
-import Home from "./pages/Home"
+import Home from "./pages/Home";
 import Browse from "./pages/Browse";
 import Student from "./components/dashboard/Student";
 
