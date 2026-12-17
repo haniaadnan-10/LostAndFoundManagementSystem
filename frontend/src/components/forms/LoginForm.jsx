@@ -18,18 +18,18 @@ const LoginForm = () => {
     e.preventDefault();
 
     if (email === "" || password === "") {
-        setMessage("Please fill all fields");
+      setMessage("Please fill all fields");
     }
     else if (!email.endsWith("@university.edu")) {
-        setMessage("Please enter a valid university email");
+      setMessage("Please enter a valid university email");
     }
     else {
-        // Temporary login state for frontend testing
-        sessionStorage.setItem("isLoggedIn", "true");
+      // Temporary frontend login
+      sessionStorage.setItem("isLoggedIn", "true");
 
-        const destination = location.state?.from?.pathname || "/";
+      const destination = location.state?.from || "/";
 
-        navigate(destination, { replace: true });
+      navigate(destination, { replace: true });
     }
   };
 
@@ -40,18 +40,18 @@ const LoginForm = () => {
         <section className="mx-auto w-full max-w-[1328px] px-6 md:px-8 py-10 md:py-12">
           <div className="mx-auto max-w-lg">
             <div className="mb-8 ">
-            <p className="font-mono font-semibold text-xs text-forest mb-3 uppercase">FindIt / Campus access</p>
+              <p className="font-mono font-semibold text-xs text-forest mb-3 uppercase">FindIt / Campus access</p>
 
-            <h1 className="mb-3 text-3xl font-sans font-extrabold tracking-tight sm:text-5xl">
-              Welcome Back.
-            </h1>
+              <h1 className="mb-3 text-3xl font-sans font-extrabold tracking-tight sm:text-5xl">
+                Welcome Back.
+              </h1>
 
-            <p className="text-base text-muted max-w-2xl">
-              Use your university email and password to continue.
-            </p>
-          </div>
+              <p className="text-base text-muted max-w-2xl">
+                Use your university email and password to continue.
+              </p>
+            </div>
 
-          {/* form  */}
+            {/* form  */}
             <form
               onSubmit={handleLogin}
               noValidate
@@ -91,7 +91,7 @@ const LoginForm = () => {
               <button
                 type="submit"
                 className="mb-2 w-full inline-flex justify-center items-center border-[1.5px] border-ink bg-forest px-4 py-2.5 font-bold text-sm font-sans cursor-pointer text-white transition-all hover:-translate-y-0.5 hover:shadow-tag"
-                
+
               >
                 Login
               </button>

@@ -6,7 +6,9 @@ const FoundItemForm = () => {
         <main className="bg-paper border-b-[1.5px] border-ink">
             <section className="mx-auto w-full px-6 md:px-8 py-10 md:py-12">
                 <div>
-
+                    <p>Campus noticeboard / New report</p>
+                    <h1>Report a found item</h1>
+                    <p>Staff review submissions before they're published. Your contact details aren't posted on the noticeboard.</p>
                 </div>
             </section>
         </main>

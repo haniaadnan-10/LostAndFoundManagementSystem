@@ -2,14 +2,17 @@ import { Navigate, useLocation } from "react-router-dom";
 
 const ProtectedRoute = ({ children }) => {
 
-    const isLoggedIn = sessionStorage.getItem("isLoggedIn");
+    const isLoggedIn = sessionStorage.getItem("isLoggedIn") === "true";
     const location = useLocation();
 
     if (!isLoggedIn) {
+        const type = location.pathname.includes("found")
+            ? "found"
+            : "lost";
+
         return (
             <Navigate
-                to="/login"
-                state={{ from: location }}
+                to={`/sign-in-required/${type}`}
                 replace
             />
         );
